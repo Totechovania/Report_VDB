@@ -7,3 +7,4 @@
 *.toc
 *.synctex.gz
 *.fls
+node_modules
