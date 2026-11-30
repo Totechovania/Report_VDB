@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\caption{Поддерживаемые функции оценки расстояния}
+\label{tab:distance_functions}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{cc|cccccc}
+\toprule
+ & & PgVector & QdrantCloud & WeaviateCloud & ZillizCloud & Milvus & ElasticCloud \\
+\midrule
+\multirow{9}{*}{\rotatebox{90}{Функция расстояния}}
+ & Внутреннее произведение & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) \\
+ & Косинусное сходство & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) \\
+ & Манхэттенское расстояние & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\times\) & \(\times\) & \(\checkmark\) \\
+ & Расстояние Хэмминга & \(\checkmark\) & \(\times\) & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\times\) \\
+ & Расстояние Жаккара & \(\checkmark\) & \(\times\) & \(\times\) & \(\checkmark\) & \(\checkmark\) & \(\times\) \\
+ & Таксикабское расстояние & \(\checkmark\) & \(\times\) & \(\times\) & \(\times\) & \(\times\) & \(\checkmark\) \\
+ & Евклидово расстояние & \(\checkmark\) & \(\checkmark\) & \(\checkmark\) & \(\times\) & \(\checkmark\) & \(\checkmark\) \\
+ & Структурное сходство & \(\times\) & \(\times\) & \(\times\) & \(\times\) & \(\checkmark\) & \(\times\) \\
+ & Максимальное внутреннее произведение & \(\times\) & \(\times\) & \(\times\) & \(\times\) & \(\times\) & \(\times\) \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{2mm}
+\begin{flushleft}
+\end{flushleft}
+\end{table}

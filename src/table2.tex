@@ -1,0 +1,95 @@
+
+\begin{table*}[ht]
+\centering
+\caption{Сравнение векторных баз данных}
+\label{tab:vector-databases}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Характеристика}
+& \textbf{PgVector}
+& \textbf{QdrantCloud}
+& \textbf{WeaviateCloud}
+& \textbf{ZillizCloud}
+& \textbf{Milvus}
+& \textbf{ElasticCloud} \\
+\midrule
+
+Тип
+& Внешняя
+& Нативная
+& Нативная
+& Нативная
+& Нативная
+& Внешняя \\
+
+Подтип
+& Реляционная
+& Смешанная
+& Смешанная
+& Смешанная
+& Смешанная
+& Нереляционная \\
+
+\midrule
+\multicolumn{7}{c}{\textbf{Типы запросов}} \\
+\midrule
+
+ППБС
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+ТПБС
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+\midrule
+\multicolumn{7}{c}{\textbf{Методы индексирования}} \\
+\midrule
+
+Полный перебор
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+На основе деревьев
+& $\checkmark$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+
+На основе хеширования
+& $\checkmark$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+
+На основе графов
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+На основе квантования
+& $\checkmark$ & $\checkmark$ & $\times$ & $\checkmark$ & $\checkmark$ & $\times$ \\
+
+\midrule
+
+ЧОР
+& 7 & 4 & 6 & 4 & 6 & 4 \\
+
+\midrule
+\multicolumn{7}{c}{\textbf{Масштабируемость}} \\
+\midrule
+
+Горизонтальная
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\times$ & $\checkmark$ & $\checkmark$ \\
+
+Вертикальная
+& $\checkmark$ & $\checkmark$ & $\times$ & $\checkmark$ & $\times$ & $\times$ \\
+
+\midrule
+
+Репликация
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+Шардирование
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+Фрагментирование
+& $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+
+Максимальная размерность
+& 16\,000 & 65\,535 & 65\,535 & 32\,768 & 32\,768 & Н/Д \\
+
+\bottomrule
+\end{tabular}
+}
+\end{table*}
